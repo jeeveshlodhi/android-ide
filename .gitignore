@@ -1,0 +1,13 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Local env / secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Debug / logs
+*.log

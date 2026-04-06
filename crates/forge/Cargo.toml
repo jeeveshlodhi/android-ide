@@ -1,0 +1,8 @@
+[package]
+name = "forge"
+version = "0.1.0"
+edition = "2021"
+description = "Forge — a Zed-inspired IDE shell for Android development (gpui)"
+
+[dependencies]
+gpui = "0.2.2"
